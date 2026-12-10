@@ -225,13 +225,12 @@ DIV.snapshot {
 			height: 100%;
 			object-fit: cover;
 			object-position: top center;
-			margin: 0;
+			margin: auto;
 		}
 		
 		IMG.missingSnapshot {
 			object-fit: contain;
 			object-position: center center;
-			margin: auto;
 		}
 	}
 }
