@@ -109,6 +109,9 @@ if (isset ( $_POST ['task_id'] )) {
 					// Mise à jour du stockage de la palette de couleur sous forme de fichier à disposition du préprocesseur SCSS
 					$system->updateScssSwatchFile ();
 
+					// Mise à jour des dimensions de l'aperçu sous forme de fichier à disposition du préprocesseur SCSS
+					$system->updateScssSnapshotFile ();
+
 					// Compilation du CSS à partir du fichier SCSS avec dart-sass
 					$system->updateCssFromScss ();
 

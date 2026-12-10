@@ -86,7 +86,8 @@ left in place — don't copy the habit.
 - **CSS classes** camelCase for custom ones (`buttonBar`, `radioSubSet`, `topicPath`,
   `unlockedBookmark`); Bootstrap utilities otherwise.
 - **`<body id>`** page-scoped camelCase (`bookmarkEdit`, `loginDoc`, `topic`, `admin`).
-- **Constants** UPPER_SNAKE_CASE, defined in `inc/boot.php`.
+- **Constants** UPPER_SNAKE_CASE, defined in `inc/boot.php` or as class constants
+  (e.g. `System::SNAPSHOT_IMAGE_WIDTH`).
 
 ## 5. Models and database
 
@@ -138,9 +139,12 @@ Canonical examples: `bookmark_edit.php` (full form), `topic.php` (listing), `log
 
 ## 9. CSS / theme
 
-- `skin/theme.css` is generated from `skin/theme.scss` + `skin/swatch.scss` by **dart-sass**
-  (`sass --no-source-map`), invoked from `System::updateCssFromScss()` when saving
-  `admin/config.php`. Do not hand-edit `theme.css` casually.
+- `skin/theme.css` is generated from `skin/theme.scss` + `skin/swatch.scss` + `skin/snapshot.scss`
+  by **dart-sass** (`sass --no-source-map`), invoked from `System::updateCssFromScss()` when
+  saving `admin/config.php`. `swatch.scss` and `snapshot.scss` are themselves generated from
+  `skin/template/` by `System::updateScssSwatchFile()` and `System::updateScssSnapshotFile()`
+  (the latter exposes the `SNAPSHOT_IMAGE_*` dimensions to CSS). Do not hand-edit `theme.css`
+  casually.
 - Theme colour `#AFD954`, background `#796d7e`; Oswald headings, Open Sans body.
 - Custom CSS uses uppercase element selectors (`BODY`, `MAIN`, `H2`) and camelCase classes;
   media queries are written with spaces: `@media ( min-width : 1200px)`.

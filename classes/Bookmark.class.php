@@ -1150,10 +1150,7 @@ class Bookmark implements CollectibleElement {
 	public function storeSnapshotFromUploadedFile($file) {
 		global $system;
 		
-		$options = [
-				'width' => 683,
-				'height' => 384
-		];
+		$options = $system->getSnapshotOptions ();
 		
 		$fb = new Feedback ();
 		try {

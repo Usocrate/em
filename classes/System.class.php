@@ -1,5 +1,7 @@
 <?php
 class System {
+	const SNAPSHOT_IMAGE_WIDTH = 683;
+	const SNAPSHOT_IMAGE_HEIGHT = 384;
 	private $dir_path;
 	private $outsourcing_dir_path;
 	private $data_dir_path;
@@ -522,6 +524,18 @@ class System {
 		}
 		return $snapshots_dir_path;
 	}
+	/**
+	 * Retourne les options de génération de l'aperçu de l'interface web d'une ressource.
+	 *
+	 * @return array
+	 * @since 12/2026
+	 */
+	public function getSnapshotOptions() {
+		return array (
+				'width' => self::SNAPSHOT_IMAGE_WIDTH,
+				'height' => self::SNAPSHOT_IMAGE_HEIGHT
+		);
+	}
 	public function getHostPurposeOptions() {
 		return array (
 				'test',
@@ -744,6 +758,18 @@ class System {
 		$output = str_replace ( "{{project_theme_color}}", $this->getProjectThemeColor (), $scssTemplate );
 		$output = str_replace ( "{{project_background_color}}", $this->getProjectBackgroundColor (), $output );
 		$outputFile = $this->getSkinPath () . DIRECTORY_SEPARATOR . 'swatch.scss';
+		return file_put_contents ( $outputFile, $output );
+	}
+	/**
+	 * Écrit le fichier SCSS exposant les dimensions de l'aperçu de l'interface web au préprocesseur CSS.
+	 *
+	 * @since 12/2026
+	 */
+	public function updateScssSnapshotFile() {
+		$scssTemplate = file_get_contents ( $this->getSkinPath () . DIRECTORY_SEPARATOR . 'template' . DIRECTORY_SEPARATOR . 'snapshot.scss' );
+		$output = str_replace ( "{{snapshot_image_width}}", self::SNAPSHOT_IMAGE_WIDTH, $scssTemplate );
+		$output = str_replace ( "{{snapshot_image_height}}", self::SNAPSHOT_IMAGE_HEIGHT, $output );
+		$outputFile = $this->getSkinPath () . DIRECTORY_SEPARATOR . 'snapshot.scss';
 		return file_put_contents ( $outputFile, $output );
 	}
 	/**

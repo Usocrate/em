@@ -9,6 +9,7 @@ $btn-font-family: "Oswald";
 $btn-font-size: 1.1rem;
 
 @import "swatch";
+@import "snapshot";
 
 $primary : $theme_color;
 $secondary : $background_color;
@@ -204,9 +205,9 @@ A.explicit {
 
 DIV.snapshot {
 	width: 85%;
-	max-width: 384px;
-	max-height: 230px;
-	aspect-ratio: 384 / 230;
+	max-width: $snapshot_image_width * 1px;
+	max-height: $snapshot_image_height * 1px;
+	aspect-ratio: #{$snapshot_image_width} / #{$snapshot_image_height};
 	margin: 0 auto;
 	border: none;
 	overflow: hidden;
