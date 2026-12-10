@@ -221,7 +221,7 @@ DIV.snapshot {
 		
 		IMG {
 			display: block;
-			width: 100%;
+			width: auto;
 			height: 100%;
 			object-fit: cover;
 			object-position: top center;
@@ -229,8 +229,6 @@ DIV.snapshot {
 		}
 		
 		IMG.missingSnapshot {
-			width: auto;
-			height: 100%;
 			object-fit: contain;
 			object-position: center center;
 			margin: auto;
