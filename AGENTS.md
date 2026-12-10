@@ -119,6 +119,9 @@ PHP is the template engine. Use Bootstrap 5.3 markup (`row`, `col-lg-4`, `mb-3`,
 `<body id="…"><main><header><h1>…</h1></header><section><h2>…</h2>…</section></main>`.
 Head tags come from `$system->writeHeadCommonMetaTags()` / `writeHeadCommonLinkTags()`;
 Bootstrap JS from `BOOTSTRAP_JS_URI`; icons are Font Awesome 5 (`fas fa-edit`).
+Charts use **Billboard.js** (local pkgd bundle, D3 inclus) via `BILLBOARD_CSS_URI` /
+`BILLBOARD_JS_URI` (defined in `inc/boot.php`, assets in `outsourcing/`); render with
+`bb.generate({...})`.
 
 Canonical examples: `bookmark_edit.php` (full form), `topic.php` (listing), `login.php`.
 
