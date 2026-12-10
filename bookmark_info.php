@@ -31,6 +31,7 @@ header ( 'charset=utf-8' );
 <title><?php echo $system->projectNameToHtml().' &gt; '.$doc_title; ?></title>
 	<?php echo $system->writeHeadCommonMetaTags(); ?>
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
+	<link rel="stylesheet" href="<?php echo C3_CSS_URI ?>" type="text/css" />
 	<script src="<?php echo D3_URI ?>"></script>
 <script src="<?php echo D3CHART_URI ?>"></script>
 <script src="<?php echo C3_URI ?>"></script>
