@@ -39,10 +39,11 @@ header ( 'charset=utf-8' );
 		<header>
 			<h1><?php echo ToolBox::toHtml($doc_title) ?></h1>
 		</header>
-		<div>
-			<ol class="bl">
-				<?php
-				$c = $system->getMostSeasonnallyHitBookmarkCollection ();
+		<section>
+			<?php
+			$c = $system->getMostSeasonnallyHitBookmarkCollection ();
+			if (count ( $c ) > 0) {
+				echo '<ol class="bl">';
 				$i = $c->getIterator ();
 				do {
 					$b = $i->current ();
@@ -52,7 +53,7 @@ header ( 'charset=utf-8' );
 						$cssClasses [] = 'inactive';
 					}
 					echo '<li class="' . implode ( ' ', $cssClasses ) . '">';
-					echo $b->getHtmlSnapshot ();
+					echo '<div class="theater">' . $b->getHtmlSnapshot () . '</div>';
 					echo '<div class="text">';
 					echo isset ( $highlighter ) ? $highlighter->getString ( $b->getHtmlLink () ) : $b->getHtmlLink ();
 					if ($system->isUserAuthenticated ()) {
@@ -78,14 +79,22 @@ header ( 'charset=utf-8' );
 					echo '</div>';
 					echo '</li>';
 				} while ( $i->next () );
-				?>
-			</ol>
-		</div>
+				echo '</ol>';
+			} else {
+				echo '<div><p>Aucune ressource !</p></div>';
+			}
+			?>
+		</section>
 	</main>
 	<script>
-	  document.addEventListener('DOMContentLoaded', function() {
-	    new Masonry('.bl', { itemSelector: 'li' });
-	  });
+		document.addEventListener("DOMContentLoaded", function() {
+			const bls = document.querySelectorAll('.bl');
+			for (let bl of bls) {
+				let m = new Masonry( bl, {
+					itemSelector: 'li',
+				});
+			}
+		});
 	</script>
 </body>
 </html>

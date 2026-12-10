@@ -242,8 +242,13 @@ header ( 'charset=utf-8' );
 		
 	</main>
 	<script>
-		document.addEventListener('DOMContentLoaded', function() {
-		    new Masonry('.bl', { itemSelector: 'li' });
+		document.addEventListener("DOMContentLoaded", function() {
+			const bls = document.querySelectorAll('.bl');
+			for (let bl of bls) {
+				let m = new Masonry( bl, {
+					itemSelector: 'li',
+				});
+			}
 		});
 	</script>
 </body>
