@@ -201,10 +201,13 @@ A:hover, A.explicit {
 }
 
 DIV.snapshot {
-	height: 230px;
+	width: 85%;
+	max-width: 384px;
+	max-height: 230px;
+	aspect-ratio: 384 / 230;
 	margin: 0 auto;
 	border: none;
-	overflow:hidden;
+	overflow: hidden;
 	box-shadow: 0 0 20px rgba(0, 0, 0, .3);
 	
 	A {
@@ -216,13 +219,17 @@ DIV.snapshot {
 		IMG {
 			display: block;
 			width: 100%;
-			height: auto;
+			height: 100%;
+			object-fit: cover;
+			object-position: top center;
 			margin: 0;
 		}
 		
 		IMG.missingSnapshot {
+			width: auto;
 			height: 100%;
-			width:auto;
+			object-fit: contain;
+			object-position: center center;
 			margin: auto;
 		}
 	}
@@ -231,15 +238,9 @@ DIV.snapshot {
 DIV.theater {
 	background-color: $bg;
 	width: 100%;
-	height: 152px;
 	margin: 0;
 	border: 1px solid $gray-200;
 	overflow: hidden;
-	
-	DIV.snapshot {
-		max-width: 86%;
-		height: 100%;
-	}
 }
 
 LI P {
@@ -616,24 +617,16 @@ NAV.bar {
 		}
 	}
 
-	#topicDoc {
+	#topic {
 		.bl {
 			LI.n1 {
 				width: 31.33%;
 				height: 470px;
-							
-				DIV.theater{
-					height: 182px;
-				}
 			}
 			
 			LI.n2 {
 				width: 23%;
 				height: 460px;
-				
-				DIV.theater {
-					height: 136px;
-				}
 	
 				DIV.text {
 					font-size: .9em;
@@ -663,18 +656,6 @@ NAV.bar {
 		float: left;
 		width: 46%;
 		margin: .4em 2%;
-	}
-	
-	#mosthitbookmarks {
-		DIV.theater {
-			height: 160px;
-		}
-	}
-	
-	#publisher {
-		DIV.theater {
-			height: 160px;
-		}
 	}
 		
 	#sortBar {
@@ -757,10 +738,6 @@ NAV.bar {
 		height:auto;
 	}
 	
-	DIV.theater {
-		height: 180px;
-	}	
-	
 	#indexDoc .bl LI {
 		width: 31.33%;
 		height: 460px;
@@ -791,10 +768,6 @@ NAV.bar {
 	#year .bl LI {
 		height: 450px;
 		width: 31.33%;
-		
-		DIV.theater {
-			height: 180px;
-		}
 	}
 }
 
@@ -812,45 +785,10 @@ NAV.bar {
 		width: 290px;
 	}
 	
-	#bookmark {
-		DIV.theater {
-			height: 230px;
-			
-			DIV.snapshot {
-				width: 384px;
-				height: 230px;
-										
-				IMG {
-					width: 384px;
-					height: 230px;
-				}
-			}
-		}
-	}
-	
 	#topic {
 		.bl {
-			LI.n1 {
-				DIV.theater {
-					height: 230px;
-					
-					DIV.snapshot {
-						width: 384px;
-						height: 230px;
-												
-						IMG {
-							width: 384px;
-							height: 230px;
-						}
-					}
-				}
-			}
 			LI.n2 {
 				height: 380px;
-				
-				DIV.theater {
-					height: 180px;
-				}			
 			}
 		}
 	}
