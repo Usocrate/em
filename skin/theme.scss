@@ -510,58 +510,58 @@ NAV.navbar .nav-item {
 	}	
 }
 
-/* c3 */
-.c3 SVG {
+/* billboard.js */
+.bb SVG {
 	font-size: 0.8em;
 	color: $gray-600;
 }
 
-.c3-bar, .c3-shape {
+.bb-bar, .bb-shape {
 	stroke: none !important;
 }
 
-.c3-area {
+.bb-area {
 	opacity: 1
 }
 
-.c3-bars-creation-count .c3-bar, .c3-legend-item-creation-count .c3-legend-item-tile {
+.bb-bars-creation-count .bb-bar, .bb-legend-item-creation-count .bb-legend-item-tile {
 	fill: $chart-bar-fill !important;
 }
 
-.c3-texts-creation-count TEXT {
+.bb-texts-creation-count TEXT {
 	fill: $background_color !important;
 	font-weight: bold
 }
 
-.c3-bars-creation-projection .c3-bar {
+.bb-bars-creation-projection .bb-bar {
 	fill: $chart-bar-fill !important;
 	fill-opacity: 0.2
 }
 
-.c3-texts-creation-projection TEXT {
+.bb-texts-creation-projection TEXT {
 	display: none;
 }
 
-.c3-bars-hit-count .c3-bar, .c3-legend-item-hit-count .c3-legend-item-tile {
+.bb-bars-hit-count .bb-bar, .bb-legend-item-hit-count .bb-legend-item-tile {
 	fill: $chart-bar-fill !important;
 	stroke: $chart-bar-fill !important;
 }
 
-.c3-texts-hit-count TEXT {
+.bb-texts-hit-count TEXT {
 	fill: $background_color !important;
 	font-weight: bold
 }
 
-.c3 LINE, .c3 PATH {
+.bb LINE, .bb PATH {
 	fill: none;
 	stroke: $theme_color;
 }
 
-.c3-ygrid-line LINE {
+.bb-ygrid-line LINE {
 	stroke: $background_color !important;
 }
 
-.c3-ygrid-line TEXT {
+.bb-ygrid-line TEXT {
 	fill: $background_color !important;
 }
 

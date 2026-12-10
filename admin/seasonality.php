@@ -30,7 +30,6 @@ header ( 'charset=utf-8' );
 <title><?php echo ToolBox::toHtml($doc_title.' ('.$system->getProjectName().')') ?></title>
 	<?php echo $system->writeHeadCommonMetaTags(); ?>
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
-	<link rel="stylesheet" href="<?php echo C3_CSS_URI ?>" type="text/css" />
 <script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 <script src="<?php echo MASONRY_URI; ?>"></script>
 </head>

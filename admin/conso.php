@@ -33,10 +33,8 @@ header ( 'charset=utf-8' );
 <title><?php echo ToolBox::toHtml($doc_title.' ('.$system->getProjectName().')') ?></title>
 	<?php echo $system->writeHeadCommonMetaTags(); ?>
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
-	<link rel="stylesheet" href="<?php echo C3_CSS_URI ?>" type="text/css" />
-<script src="<?php echo D3_URI ?>"></script>
-<script src="<?php echo D3CHART_URI ?>"></script>
-<script src="<?php echo C3_URI ?>"></script>
+	<link rel="stylesheet" href="<?php echo BILLBOARD_CSS_URI ?>" type="text/css" />
+<script src="<?php echo BILLBOARD_JS_URI ?>"></script>
 <script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
 
@@ -120,7 +118,7 @@ header ( 'charset=utf-8' );
 	array_push ( $chart_data, $year_serie, $count_serie, $projection_serie );
 	?>
 	<script>
-	var chart = c3.generate({ 
+	var chart = bb.generate({ 
 	    bindto: '#chart_container',
 	    data: {
 		    columns: <?php echo json_encode ( $chart_data ) ?>,
@@ -179,7 +177,7 @@ header ( 'charset=utf-8' );
 	}
 	?>
 	<script>
-	var chart2 = c3.generate({ 
+	var chart2 = bb.generate({ 
 	    bindto: '#chart2_container',
 	    data: {
 		    columns: <?php echo json_encode ( $chart2_data ) ?>,

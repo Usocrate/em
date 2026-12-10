@@ -78,10 +78,8 @@ $meta_description_content = $topic->getDescription () ? $topic->getDescription (
 <meta property="og:type" content="website" />
 <meta property="og:url" content="<?php echo $topic->getUrl() ?>" />
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
-	<link rel="stylesheet" href="<?php echo C3_CSS_URI ?>" type="text/css" />
-<script src="<?php echo D3_URI ?>"></script>
-<script src="<?php echo D3CHART_URI ?>"></script>
-<script src="<?php echo C3_URI ?>"></script>
+	<link rel="stylesheet" href="<?php echo BILLBOARD_CSS_URI ?>" type="text/css" />
+<script src="<?php echo BILLBOARD_JS_URI ?>"></script>
 <script src="<?php echo MASONRY_URI; ?>"></script>
 <script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
@@ -253,7 +251,7 @@ $meta_description_content = $topic->getDescription () ? $topic->getDescription (
 			?>
 			<div id="chart_container" class="chart_container"></div>
 		<script>
-			var chart = c3.generate({
+			var chart = bb.generate({
 				bindto: '#chart_container',
 				data: {
 					columns: <?php echo json_encode($data) ?>,

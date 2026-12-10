@@ -31,10 +31,8 @@ header ( 'charset=utf-8' );
 <title><?php echo $system->projectNameToHtml().' &gt; '.$doc_title; ?></title>
 	<?php echo $system->writeHeadCommonMetaTags(); ?>
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
-	<link rel="stylesheet" href="<?php echo C3_CSS_URI ?>" type="text/css" />
-	<script src="<?php echo D3_URI ?>"></script>
-<script src="<?php echo D3CHART_URI ?>"></script>
-<script src="<?php echo C3_URI ?>"></script>
+	<link rel="stylesheet" href="<?php echo BILLBOARD_CSS_URI ?>" type="text/css" />
+	<script src="<?php echo BILLBOARD_JS_URI ?>"></script>
 </head>
 <body id="bookmarkDoc">
 	<?php include './inc/menu.inc.php'; ?>
@@ -173,7 +171,7 @@ header ( 'charset=utf-8' );
 	<script>
 	document.addEventListener("DOMContentLoaded", function() {
         <?php if (isset($chartToDisplay['chart1'])): ?>
-        var chart1 = c3.generate({ 
+        var chart1 = bb.generate({ 
 		    bindto: '#<?php echo $chartToDisplay['chart1']['container_id'] ?>',
 		    data: {
 			    columns: <?php echo json_encode ( $chartToDisplay['chart1']['data'] ) ?>,
@@ -218,7 +216,7 @@ header ( 'charset=utf-8' );
     <?php endif; ?>
         
 	<?php if (isset($chartToDisplay['chart2'])): ?>
-		var chart2 = c3.generate({ 
+		var chart2 = bb.generate({ 
 		    bindto: '#<?php echo $chartToDisplay['chart2']['container_id'] ?>',
 		    data: {
 			    columns: <?php echo json_encode ( $chartToDisplay['chart2']['data'] ) ?>,
