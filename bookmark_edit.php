@@ -147,7 +147,7 @@ header ( 'charset=utf-8' );
 	<script src="js/bookmark-title-input.js"></script>
 	<script src="js/bookmark-publisher-input.js"></script>
 </head>
-<body id="bookmarkEdit">
+<body id="bookmarkEditDoc">
 	<main>
 		<header>
 			<h1><?php echo ToolBox::toHtml($doc_title) ?></h1>

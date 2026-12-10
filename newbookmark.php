@@ -64,7 +64,7 @@ header ( 'charset=utf-8' );
 	<script src="js/bookmark-url-input.js"></script>
 <script src="js/bookmark-publisher-input.js"></script>
 </head>
-<body id="bookmarkCreation">
+<body id="bookmarkCreationDoc">
 	<main>
 		<header>
 			<h1><?php echo ToolBox::toHtml($doc_title) ?></h1>

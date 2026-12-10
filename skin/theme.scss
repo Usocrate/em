@@ -159,7 +159,9 @@ DIV.alert {
 	}
 }
 
-A:hover, A.explicit {
+A:hover,
+A:focus-visible,
+A.explicit {
 	text-decoration: underline;
 }
 
@@ -305,43 +307,47 @@ LI P {
 }
 
 A.unlockedTopic {
-	color:  $white !important;
+	color: $white !important;
 	font-weight: normal !important;
 	background-color: $background_color !important;
 }
 
 A.lockedTopic {
-	color:  $white !important;
+	color: $white !important;
 	font-weight: normal !important;
-	background-color: color.scale($background_color, $lightness:30%) !important;
+	background-color: color.scale($background_color, $lightness: 30%) !important;
 }
 
-A.lockedTopic, A.unlockedTopic {
-	display:inline-block;
+A.lockedTopic,
+A.unlockedTopic {
+	display: inline-block;
 	border-radius: $radius;
 	padding: .2em .6em;
 	font-family: $btn-font-family;
-	font-weight: 100;	
+	font-weight: 100;
 }
 
-.tl LI.virtual A, .bl LI.virtual A, .navbar-default .navbar-nav>LI>A.virtualBookmark {
+.tl LI.virtual A,
+.bl LI.virtual A,
+.navbar .navbar-nav A.virtualBookmark {
 	color: $white !important;
 	font-weight: normal !important;
 	background-color: $gray-500 !important;
-	width:auto;
-	border:none;
+	width: auto;
+	border: none;
 }
 
-.bl LI.virtual A, .navbar-default .navbar-nav>LI>A.virtualBookmark {
+.bl LI.virtual A,
+.navbar .navbar-nav A.virtualBookmark {
 	padding: .1em .4em;
 }
 
-.navbar-default .navbar-nav>LI>A.virtualBookmark {
+.navbar .navbar-nav A.virtualBookmark {
 	display: inline-block;
 	margin: 10px 15px;
 }
 
-.navbar-default .navbar-nav>LI>A.virtualBookmark:HOVER {
+.navbar .navbar-nav A.virtualBookmark:hover {
 	text-decoration: underline;
 }
 
@@ -350,18 +356,19 @@ A.lockedTopic, A.unlockedTopic {
 	color: $white !important;
 }
 
-.bookmarkLink, .hotBookmarkLink {
+A.bookmarkLink,
+A.hotBookmarkLink {
 	font-family: $headings-font-family;
 	font-weight: 300;
 	font-size: 1.4em;
 	background-color: inherit;
 }
 
-.bookmarkLink {
+A.bookmarkLink {
 	color: color.scale($theme_color, $lightness: -40%);
 }
 
-.hotBookmarkLink {
+A.hotBookmarkLink {
 	color: $hot;
 }
 
@@ -404,12 +411,14 @@ NAV.bar {
 			font-family: $btn-font-family;
 			font-weight: 100;
 		}
+
 		LI.inactive {
 			color: $gray-500;
 		}		
 	}
 }
-.nav-item {
+
+NAV.navbar .nav-item {
 	font-family: $btn-font-family;
 }
 
@@ -502,7 +511,7 @@ NAV.bar {
 }
 
 /* c3 */
-.c3 svg {
+.c3 SVG {
 	font-size: 0.8em;
 	color: $gray-600;
 }
@@ -543,7 +552,7 @@ NAV.bar {
 	font-weight: bold
 }
 
-.c3 line, .c3 path {
+.c3 LINE, .c3 PATH {
 	fill: none;
 	stroke: $theme_color;
 }
@@ -617,7 +626,7 @@ NAV.bar {
 		}
 	}
 
-	#topic {
+	#topicDoc {
 		.bl {
 			LI.n1 {
 				width: 31.33%;
@@ -707,7 +716,7 @@ NAV.bar {
 		padding: .2em .4em;
 	}
 	
-	#about #chart2_container {
+	#aboutDoc #chart2_container {
 		height: 480px;
 	}
 	
@@ -743,12 +752,12 @@ NAV.bar {
 		height: 460px;
 	}
 	
-	#search .bl LI {
+	#searchDoc .bl LI {
 		height: auto;
 		width: 48%;
 	}
 	
-	#topic {
+	#topicDoc {
 		.bl {
 			LI.n1 {
 				height: 470px;
@@ -765,7 +774,7 @@ NAV.bar {
 		}
 	}
 
-	#year .bl LI {
+	#yearDoc .bl LI {
 		height: 450px;
 		width: 31.33%;
 	}
@@ -785,7 +794,7 @@ NAV.bar {
 		width: 290px;
 	}
 	
-	#topic {
+	#topicDoc {
 		.bl {
 			LI.n2 {
 				height: 380px;

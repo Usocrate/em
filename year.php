@@ -35,7 +35,7 @@ header ( 'charset=utf-8' );
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
 	<script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
-<body id="year">
+<body id="yearDoc">
 	<?php include './inc/menu.inc.php'; ?>
 	<main>
 		<header>

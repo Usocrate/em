@@ -35,7 +35,7 @@ header ( 'charset=utf-8' );
 <script src="<?php echo D3CHART_URI ?>"></script>
 <script src="<?php echo C3_URI ?>"></script>
 </head>
-<body id="bookmark">
+<body id="bookmarkDoc">
 	<?php include './inc/menu.inc.php'; ?>
 	<main>
 		<header>

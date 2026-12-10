@@ -57,7 +57,7 @@ header ( 'charset=utf-8' );
 	<?php echo $system->writeHeadCommonLinkTags(); ?>	
 	<script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
-<body id="bookmarkEdit">
+<body id="bookmarkEditDoc">
 	<main>
 		<header>
 			<h1><?php echo ToolBox::toHtml($doc_title) ?></h1>

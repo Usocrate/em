@@ -85,7 +85,7 @@ $meta_description_content = $topic->getDescription () ? $topic->getDescription (
 <script src="<?php echo MASONRY_URI; ?>"></script>
 <script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
-<body id="topic">
+<body id="topicDoc">
 	<?php include './inc/menu.inc.php'; ?>
 	<main>
 		<header class="d-lg-flex align-items-center">
