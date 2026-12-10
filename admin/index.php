@@ -29,7 +29,7 @@ header ( 'charset=utf-8' );
 	<?php echo $system->writeHeadCommonLinkTags(); ?>
 	<script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
-<body id="admin">
+<body id="adminDoc">
 	<?php include 'menu.inc.php'; ?>
 	<main>
 		<header>

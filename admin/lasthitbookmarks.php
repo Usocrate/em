@@ -33,7 +33,7 @@ header ( 'charset=utf-8' );
 	<script src="<?php echo MASONRY_URI; ?>"></script>
 <script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
-<body id="lastHitBookmarks">
+<body id="lastHitBookmarksDoc">
 	<?php include 'menu.inc.php'; ?>
 	<main>
 		<header>

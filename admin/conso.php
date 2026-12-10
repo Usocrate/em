@@ -40,7 +40,7 @@ header ( 'charset=utf-8' );
 <script src="<?php echo BOOTSTRAP_JS_URI; ?>"></script>
 </head>
 
-<body id="about">
+<body id="aboutDoc">
 	<?php include 'menu.inc.php'; ?>
 	<main id="creation_stats_div">
 		<header>
